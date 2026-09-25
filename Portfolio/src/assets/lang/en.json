@@ -15,7 +15,7 @@
   },
   "HERO": {
     "EYEBROW": "Full stack developer",
-    "TITLE": "Hi, I'm Yago 👋",
+    "TITLE": "Hi, I'm Yago Catalano Andújar 👋",
     "ROLE": "Backend Software Developer · NestJS · SQL · REST APIs · Docker",
     "DESCRIPTION": "I build backend services and REST APIs for enterprise fintech and international payment infrastructure at Silice. I work mostly with Java, NestJS and SQL databases, and I care about clean, maintainable code. Outside of work I build things with Angular and Spring Boot, and I keep an eye on distributed systems, Arduino and robotics.",
     "LOCATION": "Mérida, Spain · Hybrid",
@@ -142,6 +142,11 @@
       "TITLE": "Subtitler: Live",
       "META": "Final degree project",
       "DESCRIPTION": "Live content platforms like Twitch, Kick and YouTube still fall short on accessibility, so I built Subtitler: Live as my final project for the Higher Technician in Web Application Development. It captures the audio of a browser tab the user selects, sends fragments to AWS S3 every few seconds, and returns near real-time subtitles through Amazon Transcribe — aimed at people with hearing impairments, and at talks and conferences with no budget for interpreters."
+    },
+    "METEORO": {
+      "TITLE": "Meteoro",
+      "META": "Personal project · IoT",
+      "DESCRIPTION": "A home weather station: an ESP32 with a DHT22 sensor sends temperature and humidity to a Node.js server running in Docker on my VPS. The page shows the live reading, flags when the sensor goes quiet, and charts history from 6 hours to 30 days with hand-drawn SVG charts and no libraries."
     },
     "VKS": {
       "TITLE": "Valkiria's Vikings",

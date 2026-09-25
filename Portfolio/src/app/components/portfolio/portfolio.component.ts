@@ -20,6 +20,11 @@ export class PortfolioComponent {
       tech: ['JavaScript', 'Amazon Transcribe', 'AWS S3', 'HTML', 'CSS'],
     },
     {
+      key: 'METEORO',
+      link: 'https://catanduyago.duckdns.org/meteoro/',
+      tech: ['ESP32', 'DHT22', 'Node.js', 'Docker', 'JavaScript', 'SVG'],
+    },
+    {
       key: 'VKS',
       link: 'https://valkiriaesports.com/',
       image: 'assets/VKS.png',
