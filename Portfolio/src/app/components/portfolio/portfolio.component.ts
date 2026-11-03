@@ -14,6 +14,11 @@ interface Project {
 export class PortfolioComponent {
   projects: Project[] = [
     {
+      key: 'RIFTBOXD',
+      link: 'https://riftboxd.com',
+      tech: ['Angular', 'TypeScript', 'Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Nginx'],
+    },
+    {
       key: 'SUBTITLER',
       link: 'https://github.com/CatanduYago/Subtitler-Live',
       image: 'assets/subtitler.png',
