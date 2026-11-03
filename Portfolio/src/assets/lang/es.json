@@ -38,10 +38,22 @@
     ],
     "FACTS_TITLE": "En resumen",
     "FACTS": [
-      { "LABEL": "Ubicación", "VALUE": "Mérida, Extremadura (España)" },
-      { "LABEL": "Actualmente", "VALUE": "Desarrollador full stack en Silice España" },
-      { "LABEL": "Idiomas", "VALUE": "Español (nativo) · Inglés (B2, preparando el C2)" },
-      { "LABEL": "Enfoque", "VALUE": "Servicios backend, APIs REST y bases de datos relacionales" }
+      {
+        "LABEL": "Ubicación",
+        "VALUE": "Mérida, Extremadura (España)"
+      },
+      {
+        "LABEL": "Actualmente",
+        "VALUE": "Desarrollador full stack en Silice España"
+      },
+      {
+        "LABEL": "Idiomas",
+        "VALUE": "Español (nativo) · Inglés (B2, preparando el C2)"
+      },
+      {
+        "LABEL": "Enfoque",
+        "VALUE": "Servicios backend, APIs REST y bases de datos relacionales"
+      }
     ]
   },
   "SKILLS": {
@@ -94,6 +106,18 @@
           "Colaboro en equipos de desarrollo ágiles usando Git y Jira."
         ]
       },
+      "RIFTBOXD": {
+        "ROLE": "Fundador y desarrollador principal",
+        "COMPANY": "Riftboxd · Proyecto personal",
+        "LOCATION": "En remoto",
+        "PERIOD": "Ago 2026 — Actualidad",
+        "BULLETS": [
+          "Concebí y desarrollo Riftboxd, una plataforma social centrada en el League of Legends competitivo para registrar partidas, publicar reseñas y explorar estadísticas.",
+          "Desarrollo la aplicación full stack con Angular y Spring Boot, diseñando APIs REST y modelos de datos en PostgreSQL.",
+          "Implementé la infraestructura de despliegue en producción con Docker, Docker Compose y Nginx.",
+          "Desarrollo la integración y sincronización de datos competitivos procedentes de Leaguepedia para alimentar el catálogo y las estadísticas."
+        ]
+      },
       "VKS": {
         "ROLE": "Diseñador y desarrollador web",
         "COMPANY": "Valkirias Vikings · Profesional independiente",
@@ -138,6 +162,11 @@
     "DESCRIPTION": "Una selección de cosas que he diseñado, construido y publicado."
   },
   "PROJECTS": {
+    "RIFTBOXD": {
+      "TITLE": "Riftboxd",
+      "META": "Proyecto personal · Desarrollo full stack",
+      "DESCRIPTION": "Plataforma social para seguir el League of Legends competitivo. Permite registrar partidas, escribir reseñas, crear listas y consultar perfiles, equipos, competiciones y estadísticas. Desarrollada full stack con Angular, Spring Boot y PostgreSQL, con una infraestructura propia desplegada en producción y sincronización de datos competitivos."
+    },
     "SUBTITLER": {
       "TITLE": "Subtitler: Live",
       "META": "Trabajo de fin de ciclo",
