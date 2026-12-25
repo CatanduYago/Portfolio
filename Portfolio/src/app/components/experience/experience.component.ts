@@ -29,6 +29,14 @@ export class ExperienceComponent {
       tech: ['NestJS', 'Java', 'REST APIs', 'SQL', 'Git', 'Jira', 'Angular'],
     },
     {
+      key: 'RIFTBOXD',
+      logo: null,
+      monogram: 'R',
+      start: new Date(2026, 7, 1), // August 2026
+      current: true,
+      tech: ['Angular', 'TypeScript', 'Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Nginx'],
+    },
+    {
       key: 'VKS',
       logo: 'assets/VKS-logo.png',
       start: new Date(2025, 5, 1), // June 2025

@@ -20,8 +20,9 @@ export class PortfolioComponent {
       tech: ['JavaScript', 'Amazon Transcribe', 'AWS S3', 'HTML', 'CSS'],
     },
     {
-      key: 'RIFT',
-      tech: ['Java', 'Spring Boot', 'PostgreSQL'],
+      key: 'RIFTBOXD',
+      link: 'https://riftboxd.com',
+      tech: ['Angular', 'TypeScript', 'Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Nginx'],
     },
     {
       key: 'PLAY',

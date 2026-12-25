@@ -147,6 +147,18 @@
           "Participé en el desarrollo de estrategia de juego y el análisis de rivales, más allá de los entrenamientos.",
           "Dejé el proyecto para centrarme en mis estudios, llevándome mucha práctica en análisis estratégico y trabajo en equipo bajo presión."
         ]
+      },
+      "RIFTBOXD": {
+        "ROLE": "Fundador y desarrollador principal",
+        "COMPANY": "Riftboxd · Proyecto personal",
+        "LOCATION": "En remoto",
+        "PERIOD": "Ago 2026 — Actualidad",
+        "BULLETS": [
+          "Concebí y desarrollo Riftboxd, una plataforma social centrada en el League of Legends competitivo para registrar partidas, publicar reseñas y explorar estadísticas.",
+          "Desarrollo la aplicación full stack con Angular y Spring Boot, diseñando APIs REST y modelos de datos en PostgreSQL.",
+          "Implementé la infraestructura de despliegue en producción con Docker, Docker Compose y Nginx.",
+          "Desarrollo la integración y sincronización de datos competitivos procedentes de Leaguepedia para alimentar el catálogo y las estadísticas."
+        ]
       }
     }
   },
@@ -185,15 +197,15 @@
       "META": "Proyecto de clase",
       "DESCRIPTION": "Juego de mazmorras programado en Java con JavaFX, como proyecto fin de curso de programación."
     },
-    "RIFT": {
-      "TITLE": "Riftboxd",
-      "META": "En desarrollo · Datos deportivos",
-      "DESCRIPTION": "Desarrollo el backend que importa resultados de League of Legends desde Leaguepedia, agrupa las partidas en series y guarda los datos en PostgreSQL. Uso Codex y Claude como asistentes de programación durante el desarrollo."
-    },
     "PLAY": {
       "TITLE": "Minecraft Playtime Analyzer",
       "META": "En desarrollo · Aplicación local",
       "DESCRIPTION": "El analizador reconstruye sesiones de juego a partir de registros locales, incluidos archivos comprimidos. Permite consultar la actividad por servidor sin enviar los datos a servicios externos."
+    },
+    "RIFTBOXD": {
+      "TITLE": "Riftboxd",
+      "META": "Proyecto personal · Desarrollo full stack",
+      "DESCRIPTION": "Plataforma social para seguir el League of Legends competitivo. Permite registrar partidas, escribir reseñas, crear listas y consultar perfiles, equipos, competiciones y estadísticas. Desarrollada full stack con Angular, Spring Boot y PostgreSQL, con una infraestructura propia desplegada en producción y sincronización de datos competitivos. Uso Codex y Claude como asistentes de programación."
     }
   },
   "ACHIEVEMENTS": {

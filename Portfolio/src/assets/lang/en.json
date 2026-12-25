@@ -147,6 +147,18 @@
           "Contributed to game strategy and opponent analysis beyond regular practice.",
           "Left the project to focus on my studies, taking with me a lot of practice in strategic analysis and teamwork under pressure."
         ]
+      },
+      "RIFTBOXD": {
+        "ROLE": "Founder & Lead Developer",
+        "COMPANY": "Riftboxd · Personal project",
+        "LOCATION": "Remote",
+        "PERIOD": "Aug 2026 — Present",
+        "BULLETS": [
+          "Created and develop Riftboxd, a social platform focused on competitive League of Legends for tracking matches, publishing reviews and exploring statistics.",
+          "Build the full-stack application with Angular and Spring Boot, designing REST APIs and PostgreSQL data models.",
+          "Implemented the production deployment infrastructure using Docker, Docker Compose and Nginx.",
+          "Develop the integration and synchronisation of competitive data from Leaguepedia to power the catalogue and statistics."
+        ]
       }
     }
   },
@@ -185,15 +197,15 @@
       "META": "Coursework",
       "DESCRIPTION": "Dungeon crawler written in Java with JavaFX, as the end-of-course programming project."
     },
-    "RIFT": {
-      "TITLE": "Riftboxd",
-      "META": "In development · Esports data",
-      "DESCRIPTION": "I develop the backend that imports League of Legends results from Leaguepedia, groups games into series and stores the data in PostgreSQL. I use Codex and Claude as coding assistants."
-    },
     "PLAY": {
       "TITLE": "Minecraft Playtime Analyzer",
       "META": "In development · Desktop app",
       "DESCRIPTION": "The analyzer reconstructs play sessions from local logs, including compressed files. It shows activity by server without sending data to external services."
+    },
+    "RIFTBOXD": {
+      "TITLE": "Riftboxd",
+      "META": "Personal project · Full-stack development",
+      "DESCRIPTION": "A social platform for following competitive League of Legends. Users can log matches, write reviews, create lists and explore profiles, teams, competitions and statistics. Built full stack with Angular, Spring Boot and PostgreSQL, with self-managed production infrastructure and competitive data synchronisation. I use Codex and Claude as coding assistants."
     }
   },
   "ACHIEVEMENTS": {
