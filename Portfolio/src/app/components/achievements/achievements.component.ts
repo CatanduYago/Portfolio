@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-achievements',
   templateUrl: './achievements.component.html',
 })

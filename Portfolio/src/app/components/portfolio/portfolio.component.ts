@@ -8,6 +8,7 @@ interface Project {
 }
 
 @Component({
+  standalone: false,
   selector: 'app-portfolio',
   templateUrl: './portfolio.component.html',
 })

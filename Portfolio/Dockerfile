@@ -1,5 +1,5 @@
 # ---------- Build Angular ----------
-FROM node:20-alpine AS build
+FROM node:22-alpine AS build
 
 WORKDIR /app
 
@@ -10,7 +10,7 @@ RUN npm ci
 # Copia el proyecto
 COPY . .
 
-# Compila Angular 14 en producción
+# Compila Angular en producción
 RUN npm run build -- --configuration production
 
 # ---------- Servidor web ----------

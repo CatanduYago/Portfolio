@@ -9,6 +9,7 @@ interface Testimonial {
 }
 
 @Component({
+  standalone: false,
   selector: 'app-testimonials',
   templateUrl: './testimonials.component.html',
 })

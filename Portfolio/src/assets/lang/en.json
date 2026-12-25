@@ -52,7 +52,7 @@
       },
       {
         "LABEL": "Mobility",
-        "VALUE": "Category B driving licence · Available to travel for work"
+        "VALUE": "Category B driving licence · Geographic mobility"
       },
       {
         "LABEL": "Focus",
@@ -105,6 +105,7 @@
         "PERIOD": "May 2026 — Present",
         "BULLETS": [
           "I develop the web POS and build both mobile versions from scratch in React Native, including the Android app (APK) and the super app.",
+          "I design agents with Claude and automate API testing in Postman. I configure access token retrieval and reuse for authenticated POST requests such as user creation.",
           "Develop backend services using Java and NestJS for enterprise fintech products.",
           "Design and maintain REST APIs consumed across internal and client-facing systems.",
           "Work with SQL databases and international payment workflows.",
@@ -205,7 +206,7 @@
     "RIFTBOXD": {
       "TITLE": "Riftboxd",
       "META": "Personal project · Full-stack development",
-      "DESCRIPTION": "A social platform for following competitive League of Legends. Users can log matches, write reviews, create lists and explore profiles, teams, competitions and statistics. Built full stack with Angular, Spring Boot and PostgreSQL, with self-managed production infrastructure and competitive data synchronisation. I use Codex and Claude as coding assistants."
+      "DESCRIPTION": "A social platform for following competitive League of Legends. Users can log matches, write reviews, create lists and explore profiles, teams, competitions and statistics. Built full stack with Angular, Spring Boot and PostgreSQL, with self-managed production infrastructure and competitive data synchronisation. I use Claude as a coding assistant."
     }
   },
   "ACHIEVEMENTS": {

@@ -11,6 +11,7 @@ interface SkillGroup {
 }
 
 @Component({
+  standalone: false,
   selector: 'app-skills',
   templateUrl: './skills.component.html',
 })

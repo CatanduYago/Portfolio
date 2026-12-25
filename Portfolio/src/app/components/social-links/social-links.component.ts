@@ -7,6 +7,7 @@ interface SocialLink {
 }
 
 @Component({
+  standalone: false,
   selector: 'app-social-links',
   templateUrl: './social-links.component.html',
 })

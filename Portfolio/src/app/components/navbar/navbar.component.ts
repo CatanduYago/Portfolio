@@ -2,6 +2,7 @@ import { Component, HostListener } from '@angular/core';
 import { LanguageService } from '../../services/language.service';
 
 @Component({
+  standalone: false,
   selector: 'app-navbar',
   templateUrl: './navbar.component.html',
   styleUrls: ['./navbar.component.css'],

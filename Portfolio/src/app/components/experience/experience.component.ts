@@ -14,6 +14,7 @@ interface Experience {
 }
 
 @Component({
+  standalone: false,
   selector: 'app-experience',
   templateUrl: './experience.component.html',
 })
@@ -26,7 +27,7 @@ export class ExperienceComponent {
       monogram: 'SILICE',
       start: new Date(2026, 4, 1), // May 2026
       current: true,
-      tech: ['NestJS', 'Java', 'REST APIs', 'SQL', 'Git', 'Jira', 'Angular'],
+      tech: ['NestJS', 'Java', 'REST APIs', 'SQL', 'Git', 'Jira', 'Angular', 'React Native', 'Claude', 'Postman'],
     },
     {
       key: 'RIFTBOXD',

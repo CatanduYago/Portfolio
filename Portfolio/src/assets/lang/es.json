@@ -52,7 +52,7 @@
       },
       {
         "LABEL": "Movilidad",
-        "VALUE": "Permiso de conducir B · Disponibilidad para desplazamientos por trabajo"
+        "VALUE": "Permiso de conducir B · Disponibilidad geográfica"
       },
       {
         "LABEL": "Enfoque",
@@ -105,6 +105,7 @@
         "PERIOD": "May 2026 — Actualidad",
         "BULLETS": [
           "Desarrollo la versión web del POS y construyo desde cero las dos versiones móviles con React Native, tanto la aplicación Android (APK) como la superapp.",
+          "Diseño agentes con Claude y automatizo pruebas de API en Postman. Configuro la obtención del token de acceso y su uso en peticiones POST autenticadas, como el alta de usuarios.",
           "Desarrollo servicios backend con Java y NestJS para productos fintech empresariales.",
           "Diseño y mantengo APIs REST consumidas por sistemas internos y de cliente.",
           "Trabajo con bases de datos SQL y flujos de pago internacionales.",
@@ -205,7 +206,7 @@
     "RIFTBOXD": {
       "TITLE": "Riftboxd",
       "META": "Proyecto personal · Desarrollo full stack",
-      "DESCRIPTION": "Plataforma social para seguir el League of Legends competitivo. Permite registrar partidas, escribir reseñas, crear listas y consultar perfiles, equipos, competiciones y estadísticas. Desarrollada full stack con Angular, Spring Boot y PostgreSQL, con una infraestructura propia desplegada en producción y sincronización de datos competitivos. Uso Codex y Claude como asistentes de programación."
+      "DESCRIPTION": "Plataforma social para seguir el League of Legends competitivo. Permite registrar partidas, escribir reseñas, crear listas y consultar perfiles, equipos, competiciones y estadísticas. Desarrollada full stack con Angular, Spring Boot y PostgreSQL, con una infraestructura propia desplegada en producción y sincronización de datos competitivos. Uso Claude como asistente de programación."
     }
   },
   "ACHIEVEMENTS": {

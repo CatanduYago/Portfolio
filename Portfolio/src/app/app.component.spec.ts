@@ -1,35 +1,33 @@
 import { TestBed } from '@angular/core/testing';
-import { RouterTestingModule } from '@angular/router/testing';
+import { AppModule } from './app.module';
+import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { AppComponent } from './app.component';
+import { LanguageService } from './services/language.service';
 
 describe('AppComponent', () => {
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
-      imports: [
-        RouterTestingModule
-      ],
-      declarations: [
-        AppComponent
-      ],
-    }).compileComponents();
+  beforeEach(() => {
+    localStorage.removeItem('portfolio.lang');
+    TestBed.configureTestingModule({
+      imports: [AppModule],
+      providers: [provideHttpClientTesting()],
+    });
   });
+  afterEach(() => localStorage.removeItem('portfolio.lang'));
 
-  it('should create the app', () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    const app = fixture.componentInstance;
-    expect(app).toBeTruthy();
-  });
-
-  it(`should have as title 'Portfolio'`, () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    const app = fixture.componentInstance;
-    expect(app.title).toEqual('Portfolio');
-  });
-
-  it('should render title', () => {
+  it('renders the portfolio router outlet', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('.content span')?.textContent).toContain('Portfolio app is running!');
+    expect(fixture.componentInstance.title).toBe('Portfolio');
+    expect(fixture.nativeElement.querySelector('router-outlet')).toBeTruthy();
+  });
+
+  it('restores Spanish and persists a switch to English', () => {
+    localStorage.setItem('portfolio.lang', 'es');
+    TestBed.createComponent(AppComponent).detectChanges();
+    const language = TestBed.inject(LanguageService);
+    expect(document.documentElement.lang).toBe('es');
+    language.toggle();
+    expect(document.documentElement.lang).toBe('en');
+    expect(localStorage.getItem('portfolio.lang')).toBe('en');
   });
 });
