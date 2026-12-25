@@ -4,6 +4,7 @@ interface Project {
   key: string;
   link?: string;
   image?: string;
+  logo?: string;
   tech: string[];
 }
 
@@ -22,6 +23,7 @@ export class PortfolioComponent {
     },
     {
       key: 'RIFTBOXD',
+      logo: 'assets/riftboxd.png',
       link: 'https://riftboxd.com',
       tech: ['Angular', 'TypeScript', 'Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Nginx'],
     },

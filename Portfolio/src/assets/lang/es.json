@@ -105,7 +105,7 @@
         "PERIOD": "May 2026 — Actualidad",
         "BULLETS": [
           "Desarrollo la versión web del POS y construyo desde cero las dos versiones móviles con React Native, tanto la aplicación Android (APK) como la superapp.",
-          "Diseño agentes con Claude y automatizo pruebas de API en Postman. Configuro la obtención del token de acceso y su uso en peticiones POST autenticadas, como el alta de usuarios.",
+          "Diseño agentes de IA con Claude para apoyar el desarrollo de software y automatizo pruebas de API en Postman.",
           "Desarrollo servicios backend con Java y NestJS para productos fintech empresariales.",
           "Diseño y mantengo APIs REST consumidas por sistemas internos y de cliente.",
           "Trabajo con bases de datos SQL y flujos de pago internacionales.",

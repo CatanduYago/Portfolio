@@ -8,6 +8,7 @@
         <div class="portfolio-head">
           <span *ngIf="!project.link" class="portfolio-title">{{ 'PROJECTS.' + project.key + '.TITLE' | translate }}</span>
           <a *ngIf="project.link" [href]="project.link" target="_blank" rel="noopener noreferrer" class="portfolio-title">
+            <img *ngIf="project.logo" [src]="project.logo" width="44" height="44" alt="" />
             {{ 'PROJECTS.' + project.key + '.TITLE' | translate }}
             <span class="arrow" aria-hidden="true">&#8599;</span>
           </a>

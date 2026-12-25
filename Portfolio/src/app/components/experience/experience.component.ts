@@ -31,8 +31,7 @@ export class ExperienceComponent {
     },
     {
       key: 'RIFTBOXD',
-      logo: null,
-      monogram: 'R',
+      logo: 'assets/riftboxd.png',
       start: new Date(2026, 7, 1), // August 2026
       current: true,
       tech: ['Angular', 'TypeScript', 'Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Nginx'],
