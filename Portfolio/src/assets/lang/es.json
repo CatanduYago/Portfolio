@@ -17,7 +17,7 @@
     "EYEBROW": "Desarrollador de software",
     "TITLE": "Yago Catalano Andújar",
     "ROLE": "Backend · Pagos internacionales · IA aplicada",
-    "DESCRIPTION": "En Silice España trabajo en pagos internacionales y en el desarrollo web de una plataforma de pagos multicanal. También desarrollo desde cero dos versiones de un TPV móvil con React Native.",
+    "DESCRIPTION": "En Silice España desarrollo aplicaciones web y móviles para pagos internacionales. Uso IA generativa para configurar agentes y automatizar tareas de desarrollo.",
     "LOCATION": "Badajoz, España · Híbrido",
     "STATUS": "Finalista SpainSkills 2026"
   },
@@ -68,7 +68,8 @@
       "DATABASES": "Bases de datos",
       "FRONTEND": "Frontend y diseño",
       "TOOLING": "Herramientas y DevOps",
-      "OTHER": "También trabajo con"
+      "OTHER": "También trabajo con",
+      "AI": "IA y automatización"
     },
     "ITEMS": {
       "ORACLE_DATABASE": "Oracle Database",
@@ -89,8 +90,17 @@
       "DOCKER": "Docker",
       "VAGRANT": "Vagrant",
       "FIGMA": "Figma",
-      "JSP": "JavaServer Pages"
-    }
+      "JSP": "JavaServer Pages",
+      "PYTHON": "Python (básico)"
+    },
+    "AI": [
+      "Claude Code",
+      "Agentes y subagentes",
+      "Skills",
+      "Hooks",
+      "Amazon Transcribe",
+      "Postman"
+    ]
   },
   "EXPERIENCE": {
     "TITLE": "Experiencia",
@@ -105,7 +115,7 @@
         "PERIOD": "May 2026 — Actualidad",
         "BULLETS": [
           "Desarrollo la aplicación web de una plataforma de pagos multicanal y construyo desde cero dos versiones del TPV móvil con React Native, una aplicación Android (APK) y una superapp.",
-          "Diseño agentes de IA con Claude para apoyar el desarrollo de software y automatizo pruebas de API en Postman.",
+          "Configuro agentes y subagentes en Claude Code. Uso skills y hooks para automatizar tareas de desarrollo y Postman para las pruebas de API.",
           "Desarrollo servicios backend con Java y NestJS para productos fintech empresariales.",
           "Diseño y mantengo APIs REST consumidas por sistemas internos y de cliente.",
           "Trabajo con bases de datos SQL y flujos de pago internacionales.",

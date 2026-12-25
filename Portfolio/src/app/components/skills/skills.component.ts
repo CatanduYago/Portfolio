@@ -67,7 +67,7 @@ export class SkillsComponent {
     'Swagger',
     'SQL (DDL, procedures, triggers)',
     'AWS S3',
-    'Amazon Transcribe',
+    'React Native',
     'Jira',
     'Agile',
     'Arduino',

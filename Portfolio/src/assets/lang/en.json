@@ -17,7 +17,7 @@
     "EYEBROW": "Software developer",
     "TITLE": "Yago Catalano Andújar",
     "ROLE": "Backend · International payments · Applied AI",
-    "DESCRIPTION": "At Silice España I work on international payments and web development for a multichannel payments platform. I’m also building two versions of a mobile POS from scratch in React Native.",
+    "DESCRIPTION": "At Silice España I build web and mobile payment applications. I use generative AI to configure agents and automate development tasks.",
     "LOCATION": "Badajoz, Spain · Hybrid",
     "STATUS": "SpainSkills 2026 finalist"
   },
@@ -68,7 +68,8 @@
       "DATABASES": "Databases",
       "FRONTEND": "Frontend & design",
       "TOOLING": "Tooling & DevOps",
-      "OTHER": "Also working with"
+      "OTHER": "Also working with",
+      "AI": "AI and automation"
     },
     "ITEMS": {
       "ORACLE_DATABASE": "Oracle Database",
@@ -89,8 +90,17 @@
       "DOCKER": "Docker",
       "VAGRANT": "Vagrant",
       "FIGMA": "Figma",
-      "JSP": "JavaServer Pages"
-    }
+      "JSP": "JavaServer Pages",
+      "PYTHON": "Python (basic)"
+    },
+    "AI": [
+      "Claude Code",
+      "Agents and subagents",
+      "Skills",
+      "Hooks",
+      "Amazon Transcribe",
+      "Postman"
+    ]
   },
   "EXPERIENCE": {
     "TITLE": "Experience",
@@ -105,7 +115,7 @@
         "PERIOD": "May 2026 — Present",
         "BULLETS": [
           "I develop the web app for a multichannel payments platform and build two mobile POS versions from scratch in React Native, one as an Android app (APK) and the other as a super app.",
-          "I build AI agents with Claude to support software development and automate API tests in Postman.",
+          "I configure agents and subagents in Claude Code. I use skills and hooks to automate development tasks and Postman for API testing.",
           "Develop backend services using Java and NestJS for enterprise fintech products.",
           "Design and maintain REST APIs consumed across internal and client-facing systems.",
           "Work with SQL databases and international payment workflows.",

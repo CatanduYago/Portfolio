@@ -2,6 +2,13 @@
   <h2 class="section-title">{{ 'SKILLS.TITLE' | translate }}</h2>
   <p class="section-lead">{{ 'SKILLS.DESCRIPTION' | translate }}</p>
 
+  <div class="skills-group">
+    <h3>{{ 'SKILLS.GROUPS.AI' | translate }}</h3>
+    <div class="chip-row">
+      <span class="chip" *ngFor="let item of ('SKILLS.AI' | translate)">{{ item }}</span>
+    </div>
+  </div>
+
   <div class="skills-group" *ngFor="let group of groups">
     <h3>{{ group.titleKey | translate }}</h3>
 
@@ -21,6 +28,7 @@
   <div class="skills-group">
     <h3>{{ 'SKILLS.GROUPS.OTHER' | translate }}</h3>
     <div class="chip-row">
+      <span class="chip">{{ 'SKILLS.ITEMS.PYTHON' | translate }}</span>
       <span class="chip" *ngFor="let item of otherSkills">{{ item }}</span>
     </div>
   </div>
