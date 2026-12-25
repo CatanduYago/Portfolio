@@ -6,7 +6,8 @@
     <article class="portfolio-item surface" *ngFor="let project of projects">
       <div class="portfolio-details">
         <div class="portfolio-head">
-          <a [href]="project.link" target="_blank" rel="noopener noreferrer" class="portfolio-title">
+          <span *ngIf="!project.link" class="portfolio-title">{{ 'PROJECTS.' + project.key + '.TITLE' | translate }}</span>
+          <a *ngIf="project.link" [href]="project.link" target="_blank" rel="noopener noreferrer" class="portfolio-title">
             {{ 'PROJECTS.' + project.key + '.TITLE' | translate }}
             <span class="arrow" aria-hidden="true">&#8599;</span>
           </a>

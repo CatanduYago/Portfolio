@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 
 interface Project {
   key: string;
-  link: string;
+  link?: string;
   image?: string;
   tech: string[];
 }
@@ -18,6 +18,14 @@ export class PortfolioComponent {
       link: 'https://github.com/CatanduYago/Subtitler-Live',
       image: 'assets/subtitler.png',
       tech: ['JavaScript', 'Amazon Transcribe', 'AWS S3', 'HTML', 'CSS'],
+    },
+    {
+      key: 'RIFT',
+      tech: ['Java', 'Spring Boot', 'PostgreSQL'],
+    },
+    {
+      key: 'PLAY',
+      tech: ['Python', 'Gzip'],
     },
     {
       key: 'METEORO',
@@ -47,10 +55,6 @@ export class PortfolioComponent {
       link: 'https://github.com/CatanduYago/Mazmorras-en-Java',
       tech: ['Java', 'JavaFX'],
     },
-    {
-      key: 'PORTFOLIO',
-      link: 'https://CatanduYago.github.io',
-      tech: ['Angular', 'ngx-translate', 'GitHub Pages'],
-    },
+
   ];
 }

@@ -14,11 +14,11 @@
     "SWITCH": "Switch to Spanish"
   },
   "HERO": {
-    "EYEBROW": "Full stack developer",
-    "TITLE": "Hi, I'm Yago Catalano Andújar 👋",
-    "ROLE": "Backend Software Developer · NestJS · SQL · REST APIs · Docker",
-    "DESCRIPTION": "I build backend services and REST APIs for enterprise fintech and international payment infrastructure at Silice. I work mostly with Java, NestJS and SQL databases, and I care about clean, maintainable code. Outside of work I build things with Angular and Spring Boot, and I keep an eye on distributed systems, Arduino and robotics.",
-    "LOCATION": "Mérida, Spain · Hybrid",
+    "EYEBROW": "Software developer",
+    "TITLE": "Yago Catalano Andújar",
+    "ROLE": "Backend · International payments · Applied AI",
+    "DESCRIPTION": "At Silice España I work on international payments and a web and mobile point-of-sale system. I’m building both mobile versions from scratch with React Native, one as an Android app (APK) and the other as a super app.",
+    "LOCATION": "Badajoz, Spain · Hybrid",
     "STATUS": "SpainSkills 2026 finalist"
   },
   "ABOUT": {
@@ -38,10 +38,26 @@
     ],
     "FACTS_TITLE": "Quick facts",
     "FACTS": [
-      { "LABEL": "Based in", "VALUE": "Mérida, Extremadura (Spain)" },
-      { "LABEL": "Currently", "VALUE": "Full stack developer at Silice España" },
-      { "LABEL": "Languages", "VALUE": "Spanish (native) · English (B2, working towards C2)" },
-      { "LABEL": "Focus", "VALUE": "Backend services, REST APIs and relational databases" }
+      {
+        "LABEL": "Based in",
+        "VALUE": "Badajoz, Extremadura (Spain)"
+      },
+      {
+        "LABEL": "Currently",
+        "VALUE": "Full stack developer at Silice España"
+      },
+      {
+        "LABEL": "Languages",
+        "VALUE": "Spanish (native) · English (B2, working towards C2)"
+      },
+      {
+        "LABEL": "Mobility",
+        "VALUE": "Category B driving licence · Available to travel for work"
+      },
+      {
+        "LABEL": "Focus",
+        "VALUE": "Backend services, REST APIs and relational databases"
+      }
     ]
   },
   "SKILLS": {
@@ -88,6 +104,7 @@
         "LOCATION": "Mérida · Hybrid",
         "PERIOD": "May 2026 — Present",
         "BULLETS": [
+          "I develop the web POS and build both mobile versions from scratch in React Native, including the Android app (APK) and the super app.",
           "Develop backend services using Java and NestJS for enterprise fintech products.",
           "Design and maintain REST APIs consumed across internal and client-facing systems.",
           "Work with SQL databases and international payment workflows.",
@@ -135,13 +152,13 @@
   },
   "WORK": {
     "TITLE": "Projects",
-    "DESCRIPTION": "A selection of things I've designed, built and shipped."
+    "DESCRIPTION": "Accessibility, data processing and web development projects. Work in progress is labelled."
   },
   "PROJECTS": {
     "SUBTITLER": {
       "TITLE": "Subtitler: Live",
       "META": "Final degree project",
-      "DESCRIPTION": "Live content platforms like Twitch, Kick and YouTube still fall short on accessibility, so I built Subtitler: Live as my final project for the Higher Technician in Web Application Development. It captures the audio of a browser tab the user selects, sends fragments to AWS S3 every few seconds, and returns near real-time subtitles through Amazon Transcribe — aimed at people with hearing impairments, and at talks and conferences with no budget for interpreters."
+      "DESCRIPTION": "The app captures audio from a shared browser tab and sends short clips to Amazon S3. Amazon Transcribe converts speech to text and the browser displays captions with a short delay."
     },
     "METEORO": {
       "TITLE": "Meteoro",
@@ -168,10 +185,15 @@
       "META": "Coursework",
       "DESCRIPTION": "Dungeon crawler written in Java with JavaFX, as the end-of-course programming project."
     },
-    "PORTFOLIO": {
-      "TITLE": "CatanduYago.github.io",
-      "META": "Open source",
-      "DESCRIPTION": "My GitHub Pages repository, where I deploy most of my projects — including this portfolio."
+    "RIFT": {
+      "TITLE": "Riftboxd",
+      "META": "In development · Esports data",
+      "DESCRIPTION": "I develop the backend that imports League of Legends results from Leaguepedia, groups games into series and stores the data in PostgreSQL. I use Codex and Claude as coding assistants."
+    },
+    "PLAY": {
+      "TITLE": "Minecraft Playtime Analyzer",
+      "META": "In development · Desktop app",
+      "DESCRIPTION": "The analyzer reconstructs play sessions from local logs, including compressed files. It shows activity by server without sending data to external services."
     }
   },
   "ACHIEVEMENTS": {
