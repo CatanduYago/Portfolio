@@ -17,7 +17,7 @@
     "EYEBROW": "Desarrollador de software",
     "TITLE": "Yago Catalano Andújar",
     "ROLE": "Backend · Pagos internacionales · IA aplicada",
-    "DESCRIPTION": "En Silice España trabajo en pagos internacionales y desarrollo un sistema de punto de venta para web y móvil. Con React Native desarrollo desde cero las dos versiones móviles del POS, una app Android (APK) y una superapp.",
+    "DESCRIPTION": "En Silice España trabajo en pagos internacionales y en el desarrollo web de una plataforma de pagos multicanal. También desarrollo desde cero dos versiones de un TPV móvil con React Native.",
     "LOCATION": "Badajoz, España · Híbrido",
     "STATUS": "Finalista SpainSkills 2026"
   },
@@ -104,7 +104,7 @@
         "LOCATION": "Mérida · Híbrido",
         "PERIOD": "May 2026 — Actualidad",
         "BULLETS": [
-          "Desarrollo la versión web del POS y construyo desde cero las dos versiones móviles con React Native, tanto la aplicación Android (APK) como la superapp.",
+          "Desarrollo la aplicación web de una plataforma de pagos multicanal y construyo desde cero dos versiones del TPV móvil con React Native, una aplicación Android (APK) y una superapp.",
           "Diseño agentes de IA con Claude para apoyar el desarrollo de software y automatizo pruebas de API en Postman.",
           "Desarrollo servicios backend con Java y NestJS para productos fintech empresariales.",
           "Diseño y mantengo APIs REST consumidas por sistemas internos y de cliente.",

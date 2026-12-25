@@ -17,7 +17,7 @@
     "EYEBROW": "Software developer",
     "TITLE": "Yago Catalano Andújar",
     "ROLE": "Backend · International payments · Applied AI",
-    "DESCRIPTION": "At Silice España I work on international payments and a web and mobile point-of-sale system. I’m building both mobile versions from scratch with React Native, one as an Android app (APK) and the other as a super app.",
+    "DESCRIPTION": "At Silice España I work on international payments and web development for a multichannel payments platform. I’m also building two versions of a mobile POS from scratch in React Native.",
     "LOCATION": "Badajoz, Spain · Hybrid",
     "STATUS": "SpainSkills 2026 finalist"
   },
@@ -104,7 +104,7 @@
         "LOCATION": "Mérida · Hybrid",
         "PERIOD": "May 2026 — Present",
         "BULLETS": [
-          "I develop the web POS and build both mobile versions from scratch in React Native, including the Android app (APK) and the super app.",
+          "I develop the web app for a multichannel payments platform and build two mobile POS versions from scratch in React Native, one as an Android app (APK) and the other as a super app.",
           "I build AI agents with Claude to support software development and automate API tests in Postman.",
           "Develop backend services using Java and NestJS for enterprise fintech products.",
           "Design and maintain REST APIs consumed across internal and client-facing systems.",
